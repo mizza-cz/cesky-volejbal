@@ -1,19 +1,8 @@
 {% extends "@components/base/base.twig" %} {% set title = "01.0_homepage" %} {%
 block main %}
-<div class="topPub">
-  <div class="container">
-    <a class="pub" href="#" target="_blank">
-      <img
-        width="1238"
-        height="100"
-        src="images/content/banner-3.png"
-        loading="lazy"
-        alt="pub"
-      />
-    </a>
-  </div>
-</div>
 
+ 
+{% include "@components/topPub/topPub.twig" %}
 {% include "@components/header/header.twig" %}
 <main class="main" aria-label="Hlavní obsah">
   {% include "@components/topstory/topstory.twig" %}
