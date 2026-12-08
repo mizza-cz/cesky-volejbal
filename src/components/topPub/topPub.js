@@ -11,7 +11,7 @@ $(".js-topPub-slider").each(function () {
     cssEase: "ease-in-out",
     speed: 800,
     autoplay: true,
-    autoplaySpeed: 2500,
+    autoplaySpeed: 5000,
     arrows: false,
     dots: false,
     pauseOnHover: false,
