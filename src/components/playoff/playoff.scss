@@ -521,3 +521,63 @@
     }
   }
 }
+
+.playoff--rounds-1 {
+  .playoff__scroll {
+    overflow: visible;
+    padding-bottom: 0;
+  }
+
+  .playoff__board {
+    display: block;
+    width: 100%;
+    max-width: 440px;
+    min-width: 0;
+    padding: 0;
+  }
+
+  .playoff__round {
+    width: 100%;
+  }
+
+  .playoff__round-title {
+    margin-bottom: 24px;
+  }
+
+  .playoff__round:last-of-type {
+    .playoff__round-body {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: stretch;
+      gap: 16px;
+      min-height: 0;
+      height: auto;
+      flex: none;
+      transform: none;
+    }
+  }
+
+  .playoff__series--final,
+  .playoff__third {
+    width: 100%;
+    margin: 0;
+  }
+
+  @include media-breakpoint-down(lg) {
+    .playoff__scroll {
+      overflow: visible;
+    }
+
+    .playoff__board {
+      width: 100%;
+      max-width: 440px;
+    }
+  }
+
+  @include media-breakpoint-down(md) {
+    .playoff__board {
+      max-width: 100%;
+    }
+  }
+}
